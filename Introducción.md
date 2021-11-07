@@ -1,6 +1,3 @@
-Arquitectura de Aplicaciones 
-* Nombre: Mauricio Sarango Idrovo
-* Fecha: 10/11/2021
 ##  Arquitectura de software
 
 Para entender el concepto de **"Estilos Arquitectónicos"** primero se debe entender en qué consiste la arquitectura a nivel de software, la cual se puede definir como el diseño de más alto nivel de la estructura de un sistema; la cual consiste en:
