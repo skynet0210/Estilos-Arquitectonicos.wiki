@@ -20,7 +20,7 @@ Algunos ejemplos de estilos arquitecturales:
   * Programación estructurada
   * Orientado a Objetos
 * Capas
- * Máquinas Virtuales
+ * Máquinas Virtuales 
  * Cliente Servidor
  * n-Tier
 * Peer-to-Peer
