@@ -16,21 +16,18 @@ En otras palabras un **Estilo Arquitectónico**:
 ## Ejemplos
 Algunos ejemplos de estilos arquitecturales:
 
-* Influenciados por los Lenguajes de Programación
+* **Influenciados por los Lenguajes de Programación**
   * Programación estructurada
   * Orientado a Objetos
-* Capas
- * Máquinas Virtuales 
- * Cliente Servidor
- * n-Tier
-* Peer-to-Peer
-* Flujo de Datos
- * Batch
- * Pipes and Filters
-* Memoria Compartida
- * Blackboard
- * Rule Based
-* Intérprete
-* Invocación Implícita
- * Event-based
- * Publisher-suscriber
+* **Capas**
+  * Máquinas Virtuales 
+  * Cliente Servidor
+  * n-Tier
+* **Peer-to-Peer**
+* **Flujo de Datos**
+  * Batch
+  * Pipes and Filters
+* **Memoria Compartida**
+  * Blackboard
+  * Rule Based
+* **Intérprete**
