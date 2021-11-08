@@ -1,3 +1,4 @@
+## Definición
 Un **Estilo Arquitectónico** se puede definir como un conjunto de decisiones de diseño arquitectural, las cuales son aplicables en un contexto de desarrollo específico y que restringen las decisiones de diseño a ese contexto además de plantear como objetivo ciertas cualidades para el sistema resultante.
 
 En otras palabras un **Estilo Arquitectónico**:
@@ -5,24 +6,24 @@ En otras palabras un **Estilo Arquitectónico**:
 * Establece un conjunto de reglas de configuración, como la topología del sistema 
 * Define una semántica para las reglas de composición de los elementos 
 * Posibilitan el análisis de los sistemas construidos sobre el estilo 
-
+## Ejemplos
 Algunos ejemplos de estilos arquitecturales:
 
-Influenciados por los Lenguajes de Programación
-Programación estructurada
-Orientado a Objetos
-Capas
-Máquinas Virtuales
-Cliente Servidor
-n-Tier
-Peer-to-Peer
-Flujo de Datos
-Batch
-Pipes and Filters
-Memoria Compartida
-Blackboard
-Rule Based
-Interprete
-Invocación Implícita
-Event-based
-Publisher-suscriber
+* Influenciados por los Lenguajes de Programación
+  * Programación estructurada
+  * Orientado a Objetos
+* Capas
+ * Máquinas Virtuales
+ * Cliente Servidor
+ * n-Tier
+* Peer-to-Peer
+* Flujo de Datos
+ * Batch
+ * Pipes and Filters
+* Memoria Compartida
+ * Blackboard
+ * Rule Based
+* Intérprete
+* Invocación Implícita
+ * Event-based
+ * Publisher-suscriber
